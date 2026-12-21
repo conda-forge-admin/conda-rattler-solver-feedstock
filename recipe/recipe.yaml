@@ -1,5 +1,5 @@
 context:
-  version: "26.11.0"
+  version: "26.12.0"
 
 package:
   name: conda-rattler-solver
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/conda/conda-rattler-solver/archive/${{ version }}.tar.gz
-  sha256: 4e1c62b6ddf164f3b7424321e1af2a70290e0ff8af2dfbb88bfedd0f0d57e536
+  sha256: 0a03493f0a21c98fdf04176da95233fc0bb4c4aaeda3046d439647a2e48b2f27
 
 build:
   noarch: python
   script: SETUPTOOLS_SCM_PRETEND_VERSION="${{ version }}" python -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
